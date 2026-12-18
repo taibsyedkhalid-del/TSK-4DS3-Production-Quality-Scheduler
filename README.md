@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project was developed for the PROCTECH 4DS3 Data Structures and Algorithms final portfolio at McMaster University.
+This project was developed for the SFWRTECH 4DS3 Data Structures and Algorithms final portfolio at McMaster University.
 
 The project is inspired by my 16-month Quality Engineering co-op at Johnson Electric, where I worked with powder metal fuel cell components and gained experience in manufacturing, quality control and process improvement.
 
